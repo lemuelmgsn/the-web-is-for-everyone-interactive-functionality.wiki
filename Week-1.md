@@ -28,5 +28,9 @@ Hierna heb ik ook een Figma hi-fi schets gemaakt van de wireflow en interacties 
 ***
 ## Bouwen
 
-Ik ben als eerst begonnen met alle code kopiëren van de [repository] (https://github.com/lemuelmgsn/server-side-rendering-server-side-website) van de vorige sprint naar deze repository.
+Ik ben als eerst begonnen met alle code kopiëren van de [repository](https://github.com/lemuelmgsn/server-side-rendering-server-side-website) van de vorige sprint naar deze repository.
+***
 
+## Integreren
+
+De website staat ook gelijk live via deze link: https://fragile-lamb-panama-hat.cyclic.app
