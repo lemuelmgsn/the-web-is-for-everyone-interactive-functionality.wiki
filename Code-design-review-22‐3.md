@@ -1,1 +1,10 @@
-.
+Feedback:
+
+Om de ratingsterretjes werkend te maken moet ik het volgende doen:
+
+<% include('partials/star-rating.ejs', {personNumber: 1}) %>
+
+id= "star3 <%= person.id %> "
+name= "rate[<%= person.id %>]" name moet uniek zijn maar in dezelfde groep hetzelfde
+
+lege array maken om favorieten/ster ratings op te slaan
