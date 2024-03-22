@@ -17,3 +17,4 @@ html valideren voor bugs en als je ergens mee vastloopt
 focus: dasd{
 outline: 3px solid red
 }
+
