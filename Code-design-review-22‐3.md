@@ -8,3 +8,8 @@ id= "star3 <%= person.id %> "
 name= "rate[<%= person.id %>]" name moet uniek zijn maar in dezelfde groep hetzelfde
 
 lege array maken om favorieten/ster ratings op te slaan
+
+
+feedback voor iedereen:
+
+svg icons in partials zetten.
