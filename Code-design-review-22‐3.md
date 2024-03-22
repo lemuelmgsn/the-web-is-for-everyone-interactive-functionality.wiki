@@ -13,3 +13,4 @@ lege array maken om favorieten/ster ratings op te slaan
 feedback voor iedereen:
 
 svg icons in partials zetten.
+html valideren voor bugs en als je ergens mee vastloopt
