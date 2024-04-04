@@ -18,3 +18,11 @@ feedback voor iedereen:
 outline: 3px solid red
 }
 
+Sprint review 2
+
+Weer opletten op de styling, meer huisstijl toepassen
+
+De text op de kaartjes zijn een beetje te krap dus meer opletten op de ruimte
+
+ook rekening houden  met scroll ding van andere gebruikers rating omdat het op mobile moelijker is om te scrollen binnen het scrollen
+
