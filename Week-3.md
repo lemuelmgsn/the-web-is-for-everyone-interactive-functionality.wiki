@@ -38,6 +38,11 @@ Toen ik het css attribuut popover had gebruikt in mijn code had ik het op andere
 ## Met links:
 ![image](https://github.com/lemuelmgsn/the-web-is-for-everyone-interactive-functionality/assets/144004180/56f99c91-38d3-4e99-a00e-b354fd645b87)
 ![image](https://github.com/lemuelmgsn/the-web-is-for-everyone-interactive-functionality/assets/144004180/4dff3c49-3aee-4bfb-afaf-7403753bb373)
+Als je dan op terug klikt word je terug gestuurd naar de /fav-lijst url
+
+## Hoe het eruit ziet op FireFox:
+![image](https://github.com/lemuelmgsn/the-web-is-for-everyone-interactive-functionality/assets/144004180/a09b3f77-863b-48f3-bb5c-338f8b29d8fd)
+
 
 Als je dan op terug klikt word je terug gestuurd naar de /fav-lijst url
 
